@@ -1,0 +1,194 @@
+.browserConnect {
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.browserConnect .intro {
+  gap: 12px;
+}
+.browserConnect p,
+.browserFlow p,
+.oauthAlternative {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.browserCard {
+  padding: 18px;
+  background: #f7f6ff;
+  border: 1px solid #dedaf8;
+  border-radius: 14px;
+  gap: 12px;
+}
+.browserCard b {
+  color: #3f3870;
+  font-size: 14px;
+}
+.browserCard .row > span {
+  padding: 4px 9px;
+  color: #5a48b6;
+  background: #ece8ff;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.browserCard [role="alert"] {
+  color: #a43132;
+}
+.browserCard .primary {
+  width: 100%;
+}
+.browserCard label,
+.browserCard input {
+  min-width: 0;
+  width: 100%;
+}
+.oauthAlternative summary {
+  cursor: pointer;
+  color: var(--purple);
+  font-weight: 550;
+}
+.oauthAlternative .signin {
+  margin-top: 16px;
+}
+@media (max-width: 510px) {
+  .browserCard {
+    padding: 13px;
+  }
+  .browserCard .row {
+    white-space: normal;
+    flex-wrap: wrap;
+  }
+}
+.accountType {
+  display: flex;
+  gap: 5px;
+  background: #f2f3f9;
+  padding: 4px;
+  border-radius: 12px;
+}
+.accountType button {
+  flex: 1;
+  height: 38px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 9px;
+  color: #596178;
+}
+.accountType [aria-pressed="true"] {
+  background: white;
+  color: var(--purple);
+  box-shadow: 0 1px 4px #1b16401a;
+}
+.netGrid button[aria-label="Facebook Page"] {
+  font-size: 12px;
+  padding-inline: 8px;
+  gap: 6px;
+}
+i.manual {
+  background: #c06717;
+}
+.pendingPosts {
+  padding: 11px 16px;
+  background: #fff6e7;
+  color: #914514;
+  width: 100%;
+  margin-top: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 10px;
+}
+.manualCard {
+  padding: 14px;
+  border: 1px solid #f0ddbc;
+  border-radius: 12px;
+  gap: 12px;
+}
+.manualCard p {
+  font-size: 13px;
+  line-height: 1.5;
+}
+.manualCard .row {
+  white-space: normal;
+}
+.manualCard a {
+  font-size: 13px;
+  text-decoration: none;
+}
+.personalMode {
+  padding: 14px;
+  gap: 10px;
+  border-radius: 12px;
+  background: #f7f6ff;
+  font-size: 13px;
+}
+.personalMode .row {
+  white-space: normal;
+  line-height: 1.5;
+}
+.personalMode input[type="checkbox"] {
+  width: 16px;
+  flex: none;
+  height: 16px;
+  accent-color: var(--purple);
+}
+.launcher {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.launchFields {
+  display: grid;
+  grid-template-columns: minmax(152px, 0.8fr) minmax(0, 1.45fr);
+  gap: 12px;
+}
+.launchFields label,
+.launchAddress {
+  display: grid;
+  font-size: 13px;
+  font-weight: 560;
+  gap: 8px;
+  min-width: 0;
+}
+.launchAddress > .row,
+.stack .launchFields select {
+  height: 41px;
+  border: 1px solid #dfe1e9;
+  background: white;
+  border-radius: 9px;
+  padding: 0 11px;
+  width: 100%;
+  min-width: 0;
+  font-size: 13px;
+}
+.launchAddress > .row {
+  padding-right: 4px;
+  gap: 7px;
+  color: var(--purple);
+}
+.launchAddress a {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-decoration: none;
+  color: inherit;
+  font-weight: 500;
+}
+.launchAddress a:hover {
+  text-decoration: underline;
+}
+.launchAddress a[aria-disabled="true"] {
+  color: var(--muted);
+  cursor: default;
+}
+.launchAddress .icon {
+  flex: none;
+  height: 32px;
+  width: 32px;
+}
+@media (max-width: 650px) {
+  .launchFields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

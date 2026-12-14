@@ -1,0 +1,135 @@
+.netGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 10px;
+}
+.netGrid .chip {
+  height: 48px;
+  justify-content: flex-start;
+  padding: 0 13px;
+  gap: 10px;
+}
+.signin {
+  border-top: 1px solid var(--line);
+  padding-top: 21px;
+  gap: 14px;
+  min-width: 0;
+}
+.signin .intro {
+  gap: 13px;
+}
+.intro h3 {
+  font-size: 15px;
+  margin-bottom: 3px;
+}
+.signin p,
+.setup a,
+.pickAccounts p,
+.hook {
+  font-size: 13px;
+}
+.signin .loginButton {
+  height: 46px;
+  background: #22223b;
+  border: 0;
+  font-weight: 580;
+  box-shadow: none;
+  position: relative;
+}
+.signin .loginButton:hover {
+  background: #353553;
+}
+.loginButton .brand {
+  background: white;
+  border-radius: 6px;
+  padding: 2px;
+}
+.loginButton .lucide-chevron-right {
+  position: absolute;
+  right: 15px;
+}
+.signin small {
+  margin: 0;
+  gap: 6px;
+}
+.configButton,
+.setup a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--purple);
+  font-weight: 570;
+  gap: 6px;
+  text-decoration: none;
+  font-size: 13px;
+}
+.setup a:hover {
+  text-decoration: underline;
+}
+.setup {
+  background: #f8f9fc;
+  padding: 18px;
+  border-radius: 12px;
+  gap: 16px;
+}
+.setup .stack {
+  gap: 9px;
+}
+.setup a {
+  margin-top: 5px;
+}
+.setup .callback {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  justify-content: space-between;
+  padding: 4px 9px;
+  margin-bottom: 8px;
+}
+.callback code {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.callback button {
+  flex: none;
+}
+.hook form {
+  padding-top: 20px;
+}
+.pickAccounts {
+  border: 1px solid #d8d1ff;
+  background: #faf9ff;
+  border-radius: 12px;
+  padding: 18px;
+}
+.choice {
+  height: auto;
+  min-height: 58px;
+  min-width: 0;
+  max-width: 100%;
+}
+.pickAccounts .selected {
+  border-color: var(--purple);
+}
+@media (max-width: 510px) {
+  .netGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .netGrid .chip {
+    height: 40px;
+  }
+  .signin .loginButton {
+    font-size: 13px;
+  }
+  .setup {
+    padding: 12px;
+  }
+  .signin .loginButton > svg {
+    display: none;
+  }
+  .signin input {
+    max-width: 100%;
+  }
+  .signin .row {
+    white-space: normal;
+  }
+}
